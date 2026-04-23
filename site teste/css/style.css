@@ -1,0 +1,12 @@
+body{
+    background-color: black;
+}
+
+button{
+    margin: 350px 750px;
+    border-radius: 5px;
+    padding: 20px 50px;
+    font-size: 18px;
+    background-color: black;
+    color:white;
+}
